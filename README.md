@@ -1,0 +1,1 @@
+- Para rodar a aplicação, precisa de uma chave da API da hgbrasil (https://hgbrasil.com/). A chave deve ser armazenada em uma variável chamada VITE_WEATHER_API_KEY dentro de um arquivo chamado .env.local que deve ser localizado na raiz do projeto.
